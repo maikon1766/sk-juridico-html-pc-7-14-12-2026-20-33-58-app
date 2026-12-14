@@ -1,7 +1,7 @@
-// service-worker.js — gerado pelo Mini SK em 14/12/2026, 20:34:31
+// service-worker.js — gerado pelo Mini SK em 14/12/2026, 20:38:57
 // Não precisa mexer: ele guarda sozinho o que o app usa.
 const PREFIXO = 'sk-sk-juridico-html-';
-const CACHE = PREFIXO + 'mxnwtgiy';
+const CACHE = PREFIXO + 'mxnwz61t';
 // Lista feita automaticamente (para funcionar sem internet logo após instalar)
 const GUARDAR = [
   "./",

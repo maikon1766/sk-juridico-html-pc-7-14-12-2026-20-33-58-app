@@ -1,11 +1,21 @@
-// service-worker.js — gerado pelo Mini SK em 14/12/2026, 20:34:36
+// service-worker.js — gerado pelo Mini SK em 14/12/2026, 20:38:41
 // Não precisa mexer: ele guarda sozinho o que o app usa.
 const PREFIXO = 'sk-sk-juridico-html-pc-7-14-12-20-';
-const CACHE = PREFIXO + 'mxnwtk5v';
+const CACHE = PREFIXO + 'mxnwyt9s';
 // Lista feita automaticamente (para funcionar sem internet logo após instalar)
 const GUARDAR = [
   "./",
   "./ABRIR-JURIDICO.bat",
+  "./android/app/build.gradle",
+  "./android/app/src/main/AndroidManifest.xml",
+  "./android/app/src/main/assets/__ponte.js",
+  "./android/app/src/main/java/app/minisk/shell/MainActivity.java",
+  "./android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "./android/app/src/main/res/xml/rede.xml",
+  "./android/build.gradle",
+  "./android/gradle.properties",
+  "./android/settings.gradle",
+  "./apk.config.json",
   "./app/css/app.css",
   "./app/favicon.ico",
   "./app/ferramentas/ai-studio/icons/icon-192.png",
